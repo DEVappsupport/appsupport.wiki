@@ -1,1 +1,1 @@
-Welcome to the appsupport wiki!#myapp#[http://www.baidu.com]#myapp#
+Welcome to the appsupport wiki!
