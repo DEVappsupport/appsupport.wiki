@@ -2,6 +2,8 @@
 
 Privacy Policy
 
+#externalhttp://www.baidu.com#external
+
 Effective date: October 09, 2018
 
 This app ("us", "we", or "our") operates the website and the This app mobile application (the "Service").
