@@ -3,7 +3,7 @@
 Privacy Policy
 
 Effective date: October 09, 2018
-
+#externalhttp://www.baidu.com#external
 This app ("us", "we", or "our") operates the website and the This app mobile application (the "Service").
 
 This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data. Our Privacy Policy for This app is managed through Free Privacy Policy.
