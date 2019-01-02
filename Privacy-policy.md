@@ -92,4 +92,6 @@ Contact Us
 
 If you have any questions about this Privacy Policy, please contact us:
 
+#externalhttp://www.baidu.com#external
+
 By email: john.h2@energyvillas.com
